@@ -1,6 +1,6 @@
 # User Stories: Геймификация
 
-> Соглашения, формат ID и DoD: [README](README.md). Фичи: [Бэклог](../Бэклог.md).
+> Соглашения, формат ID и DoD: [README](RecallApp-US-README). Фичи: [Бэклог](RecallApp-Бэклог).
 
 ## Фичи области
 
