@@ -6,9 +6,9 @@
 
 | ID | Фича | Статус | Слот |
 |----|------|--------|:----:|
-| GAME-03 | Викторины | social | M7 |
-| GAME-01 | Достижения | social | M8 |
-| GAME-02 | Награды / стрики | social | M8 |
+| GAME-03 | Викторины | social | iteration-7 |
+| GAME-01 | Достижения | social | iteration-8 |
+| GAME-02 | Награды / стрики | social | iteration-8 |
 
 ## GAME-03 Викторины
 
