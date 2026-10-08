@@ -4,6 +4,6 @@
 
 ## Проекты
 
+- **DND5E-CE** — TBD
+- **FinanceTrack** — TBD
 - **[[RecallApp|RecallApp]]** — платформа обучения с интервальным повторением. Vision, план, user stories, разбор конкурентов.
-
-_FinanceTrack, eShop — добавляются по мере переноса._

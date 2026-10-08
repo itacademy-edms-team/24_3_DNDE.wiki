@@ -4,7 +4,7 @@
 
 ---
 
-**RecallApp** · по иерархии вывода
+## RecallApp
 
 ### 1. Замысел, наука, рынок
 - [[Проект|RecallApp-Проект]]
@@ -38,5 +38,4 @@
 - [[Мультиплеер|RecallApp-US-Мультиплеер]]
 
 ### 6. Decision Records
-
-TBD
+- TBD
