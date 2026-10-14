@@ -1,6 +1,6 @@
 # Бэклог
 
-> **Реестр фич перенесён в Issues** → tracking-issue [#60 RecallApp — Backlog](../../issues/60).
+> **Реестр фич перенесён в Issues** → tracking-issue [#60 RecallApp — Backlog](https://github.com/itacademy-edms-team/24_3_DNDE/issues/60).
 > Там живут: фичи (эпики), легенда (ID / размеры / слоты-итерации / зависимости), критический путь, off-scope, spikes, статусы и прогресс.
 > Эта страница — только навигация: где что лежит.
 
